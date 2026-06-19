@@ -1,0 +1,14 @@
+{
+  "allow_install": {
+    "description": "是否允许通过聊天指令安装插件",
+    "type": "boolean",
+    "hint": "开启后可使用 /plugin install <github_url> 安装插件。注意：安装插件会执行 pip install，请确保来源可信。",
+    "default": false
+  },
+  "allow_uninstall": {
+    "description": "是否允许通过聊天指令卸载插件",
+    "type": "boolean",
+    "hint": "开启后可使用 /plugin uninstall <插件名> 卸载插件。卸载后插件代码将被删除，请谨慎开启。",
+    "default": false
+  }
+}
