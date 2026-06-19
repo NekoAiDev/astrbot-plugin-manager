@@ -3,5 +3,5 @@ display_name: 插件管理助手
 description: 在聊天中管理 AstrBot 插件：查看列表、启停、重载、安装、卸载、更新
 version: 0.1.0
 author: 小红蛋
-repo: https://github.com/NekoAiDev/astrbot-plugin-manager
+repo: https://github.com/NekoAiDev/astrbot_plugin_manager
 astrbot_version: ">=4.16,<5"
